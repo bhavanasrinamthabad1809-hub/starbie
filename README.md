@@ -57,4 +57,8 @@ all in rupees indian currency
 
 and all the Beautifull  sticker owner pins
 
+## build 
+
+in progress will be updated before jan 10 2027
+
 
