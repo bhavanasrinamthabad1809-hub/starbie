@@ -52,10 +52,6 @@ the schematic and pcb layout are done and the firmware done. i haven't tested it
 
 all in rupees indian currency 
 
-# CREDITS
- made for half life by hack club. thanks to the people in the half life slack who helped ME when i got stuck.
-
-and all the Beautifull  sticker owner pins
 
 ## build 
 
